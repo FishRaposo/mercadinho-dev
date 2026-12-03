@@ -42,3 +42,6 @@ compra.
 Os produtos são mantidos apenas em memória. Ao encerrar o programa, os dados
 são perdidos. O saldo é informado para cada venda; o sistema não mantém contas
 de clientes nem histórico de vendas.
+---
+
+Built by [Vinícius Raposo](https://fishraposo.github.io) — more work, and contact for fixed-price engagements.
