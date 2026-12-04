@@ -1,3 +1,8 @@
+> **Archived.** This repository is kept as a historical reference and is no longer maintained.
+> For current work, see the [portfolio](https://fishraposo.github.io).
+
+---
+
 # Mercadinho Dev
 
 Sistema de linha de comando para cadastro de produtos, consulta de estoque e
